@@ -1,9 +1,138 @@
 {
-  "generated_at": "2026-11-28T23:58:20Z",
-  "next_update_at": "2026-11-29T00:28:20Z",
+  "generated_at": "2026-11-29T07:11:55Z",
+  "next_update_at": "2026-11-29T07:41:55Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +1.60%, Nasdaq +2.31%, Dow Jones +1.18% at the last close or live price. VIX is 23.8 (moderate). Biggest watchlist move: Tesla +5.22%. Bitcoin -0.9% over 24h, Ethereum -0.9%. Crypto Fear & Greed: 10 (Extreme Fear). 3 of 45 recent headlines are flagged as possible market movers.",
-  "calendar": [],
+  "snapshot": "US stocks: S&P 500 +1.60%, Nasdaq +2.31%, Dow Jones +1.18% at the last close or live price. VIX is 23.8 (moderate). Biggest watchlist move: Tesla +5.22%. Bitcoin -0.1% over 24h, Ethereum -0.1%. Crypto Fear & Greed: 11 (Extreme Fear). 3 of 45 recent headlines are flagged as possible market movers.",
+  "calendar": [
+    {
+      "title": "BOJ Gov Ueda Speaks",
+      "country": "JPY",
+      "time": "2026-11-30T01:05:00Z",
+      "impact": "High",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "title": "German Prelim CPI m/m",
+      "country": "EUR",
+      "time": "2026-11-30T07:29:00Z",
+      "impact": "Medium",
+      "forecast": "-0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "time": "2026-11-30T14:30:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "time": "2026-11-30T16:30:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "title": "CPI Flash Estimate y/y",
+      "country": "EUR",
+      "time": "2026-12-01T10:00:00Z",
+      "impact": "Medium",
+      "forecast": "3.8%",
+      "previous": "4.0%"
+    },
+    {
+      "title": "Core CPI Flash Estimate y/y",
+      "country": "EUR",
+      "time": "2026-12-01T10:00:00Z",
+      "impact": "Medium",
+      "forecast": "2.6%",
+      "previous": "2.5%"
+    },
+    {
+      "title": "ISM Manufacturing PMI",
+      "country": "USD",
+      "time": "2026-12-01T15:00:00Z",
+      "impact": "Medium",
+      "forecast": "55.2",
+      "previous": "55.5"
+    },
+    {
+      "title": "JOLTS Job Openings",
+      "country": "USD",
+      "time": "2026-12-01T15:00:00Z",
+      "impact": "Medium",
+      "forecast": "7.49M",
+      "previous": "7.52M"
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "time": "2026-12-02T08:40:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "title": "ECB President Lagarde Speaks",
+      "country": "EUR",
+      "time": "2026-12-03T09:00:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "title": "ISM Services PMI",
+      "country": "USD",
+      "time": "2026-12-03T15:00:00Z",
+      "impact": "Medium",
+      "forecast": "54.6",
+      "previous": "54.5"
+    },
+    {
+      "title": "Average Hourly Earnings m/m",
+      "country": "USD",
+      "time": "2026-12-04T13:30:00Z",
+      "impact": "High",
+      "forecast": "0.3%",
+      "previous": "0.4%"
+    },
+    {
+      "title": "Non-Farm Employment Change",
+      "country": "USD",
+      "time": "2026-12-04T13:30:00Z",
+      "impact": "High",
+      "forecast": "92K",
+      "previous": "165K"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "USD",
+      "time": "2026-12-04T13:30:00Z",
+      "impact": "High",
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "title": "Prelim UoM Consumer Sentiment",
+      "country": "USD",
+      "time": "2026-12-04T15:00:00Z",
+      "impact": "Medium",
+      "forecast": "53.1",
+      "previous": "51.0"
+    },
+    {
+      "title": "Prelim UoM Inflation Expectations",
+      "country": "USD",
+      "time": "2026-12-04T15:00:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": "4.3%"
+    }
+  ],
   "indices": [
     {
       "symbol": "^GSPC",
@@ -217,7 +346,6 @@
       "currency": "USD",
       "as_of": "2026-11-27T21:59:59Z",
       "spark": [
-        102.19,
         102.04,
         101.88,
         101.75,
@@ -250,7 +378,6 @@
       "currency": "USD",
       "as_of": "2026-11-27T19:44:59Z",
       "spark": [
-        102.78,
         102.0,
         104.12,
         96.46,
@@ -283,7 +410,6 @@
       "currency": "USD",
       "as_of": "2026-11-27T19:44:58Z",
       "spark": [
-        4051.6,
         4031.4,
         3898.9,
         3969.6,
@@ -304,7 +430,7 @@
         3651.4,
         3561.9,
         3535.8,
-        3639.6
+        3668.5
       ]
     }
   ],
@@ -546,14 +672,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 59325,
-      "change_24h": -0.9,
-      "change_7d": -1.64,
-      "market_cap": 1193489921137,
-      "volume_24h": 15167943705,
+      "price": 59436,
+      "change_24h": -0.08,
+      "change_7d": 1.04,
+      "market_cap": 1195731179428,
+      "volume_24h": 12783839955,
       "spark": [
-        60049.8841,
-        59384.7106,
         59059.8029,
         60783.383,
         60865.1012,
@@ -593,21 +717,21 @@
         59700.664,
         59203.9005,
         59275.2116,
-        59443.2827
+        59443.2827,
+        59375.9985,
+        59314.3306
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1645.62,
-      "change_24h": -0.94,
-      "change_7d": -2.32,
-      "market_cap": 201193386955,
-      "volume_24h": 6929155290,
+      "price": 1647.82,
+      "change_24h": -0.05,
+      "change_7d": -0.32,
+      "market_cap": 201466613277,
+      "volume_24h": 5892556580,
       "spark": [
-        1678.0424,
-        1668.7162,
         1660.3269,
         1707.2784,
         1711.1638,
@@ -647,21 +771,21 @@
         1656.1508,
         1645.3995,
         1646.4201,
-        1647.6379
+        1647.6379,
+        1646.2947,
+        1644.8311
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 70.43,
-      "change_24h": -1.64,
-      "change_7d": 0.33,
-      "market_cap": 41724053043,
-      "volume_24h": 1451908870,
+      "price": 70.69,
+      "change_24h": -0.46,
+      "change_7d": 2.71,
+      "market_cap": 41882374254,
+      "volume_24h": 1333198224,
       "spark": [
-        70.0899,
-        69.4583,
         69.0643,
         70.5323,
         70.246,
@@ -701,21 +825,21 @@
         71.3676,
         70.6858,
         70.5243,
-        70.4384
+        70.4384,
+        70.551,
+        70.4327
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.939027,
-      "change_24h": -0.94,
-      "change_7d": 1.14,
-      "market_cap": 59642995838,
-      "volume_24h": 806403785,
+      "price": 0.93144,
+      "change_24h": -1.18,
+      "change_7d": 2.04,
+      "market_cap": 59161887786,
+      "volume_24h": 785104330,
       "spark": [
-        0.926,
-        0.9204,
         0.9146,
         0.9308,
         0.9242,
@@ -755,21 +879,21 @@
         0.9453,
         0.9378,
         0.9398,
-        0.9378
+        0.9378,
+        0.9398,
+        0.9371
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 551.68,
-      "change_24h": -0.47,
-      "change_7d": 0.52,
-      "market_cap": 72552672614,
-      "volume_24h": 397236474,
+      "price": 551.16,
+      "change_24h": 0.29,
+      "change_7d": 2.58,
+      "market_cap": 72483055944,
+      "volume_24h": 353566196,
       "spark": [
-        547.2541,
-        542.3747,
         538.3352,
         551.7072,
         557.4147,
@@ -809,21 +933,21 @@
         551.7861,
         548.7893,
         551.551,
-        552.3136
+        552.3136,
+        551.6811,
+        550.4894
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.056701,
-      "change_24h": -1.73,
-      "change_7d": 2.93,
-      "market_cap": 8898172539,
-      "volume_24h": 238707862,
+      "price": 0.056379,
+      "change_24h": -0.57,
+      "change_7d": 4.73,
+      "market_cap": 8847992217,
+      "volume_24h": 220232970,
       "spark": [
-        0.055,
-        0.0545,
         0.0541,
         0.0555,
         0.0551,
@@ -863,19 +987,21 @@
         0.057,
         0.0567,
         0.0566,
+        0.0564,
+        0.0568,
         0.0564
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 2064306194428.4429,
-    "market_cap_change_24h": -3.25,
-    "btc_dominance": 57.7
+    "total_market_cap": 2065067252395.1287,
+    "market_cap_change_24h": -3.11,
+    "btc_dominance": 57.8
   },
   "fear_greed": {
-    "value": 10,
+    "value": 11,
     "label": "Extreme Fear",
-    "week_ago": 12
+    "week_ago": 11
   },
   "news": [
     {
