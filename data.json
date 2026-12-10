@@ -1,49 +1,9 @@
 {
-  "generated_at": "2026-12-09T22:22:47Z",
-  "next_update_at": "2026-12-09T22:52:47Z",
+  "generated_at": "2026-12-10T10:46:47Z",
+  "next_update_at": "2026-12-10T11:16:47Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.01%, Nasdaq +0.16%, Dow Jones -0.01% at the last close or live price. VIX is 20.7 (moderate). Biggest watchlist move: Tesla -4.30%. Bitcoin +5.9% over 24h, Ethereum +5.2%. Crypto Fear & Greed: 5 (Extreme Fear). 2 of 39 recent headlines are flagged as possible market movers. High-impact events today (UTC): FOMC Economic Projections; FOMC Statement; Federal Funds Rate.",
+  "snapshot": "US stocks: S&P 500 +0.01%, Nasdaq +0.16%, Dow Jones -0.01% at the last close or live price. VIX is 21.4 (moderate). Biggest watchlist move: Tesla -4.30%. Bitcoin -1.6% over 24h, Ethereum +1.3%. Crypto Fear & Greed: 5 (Extreme Fear). 1 of 39 recent headlines are flagged as possible market movers. High-impact events today (UTC): CPI m/m; CPI y/y; Core CPI m/m.",
   "calendar": [
-    {
-      "title": "ECB President Lagarde Speaks",
-      "country": "EUR",
-      "time": "2026-12-09T09:10:00Z",
-      "impact": "Medium",
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "title": "FOMC Economic Projections",
-      "country": "USD",
-      "time": "2026-12-09T19:00:00Z",
-      "impact": "High",
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "title": "FOMC Statement",
-      "country": "USD",
-      "time": "2026-12-09T19:00:00Z",
-      "impact": "High",
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "title": "Federal Funds Rate",
-      "country": "USD",
-      "time": "2026-12-09T19:00:00Z",
-      "impact": "High",
-      "forecast": "4.25%",
-      "previous": "4.00%"
-    },
-    {
-      "title": "FOMC Press Conference",
-      "country": "USD",
-      "time": "2026-12-09T19:30:00Z",
-      "impact": "High",
-      "forecast": null,
-      "previous": null
-    },
     {
       "title": "CPI m/m",
       "country": "USD",
@@ -193,8 +153,8 @@
     {
       "symbol": "^RUT",
       "name": "Russell 2000",
-      "price": 2734.85,
-      "change": 18.36,
+      "price": 2734.86,
+      "change": 18.37,
       "change_pct": 0.68,
       "currency": "USD",
       "as_of": "2026-12-09T21:30:08Z",
@@ -219,19 +179,18 @@
         2772.91,
         2725.26,
         2716.49,
-        2734.85
+        2734.86
       ]
     },
     {
       "symbol": "^VIX",
       "name": "VIX (fear gauge)",
-      "price": 20.73,
-      "change": -1.1,
-      "change_pct": -5.04,
+      "price": 21.42,
+      "change": 0.69,
+      "change_pct": 3.33,
       "currency": "USD",
-      "as_of": "2026-12-09T21:15:01Z",
+      "as_of": "2026-12-10T10:31:31Z",
       "spark": [
-        19.92,
         19.46,
         17.49,
         18.7,
@@ -253,7 +212,8 @@
         21.67,
         23.26,
         21.83,
-        20.73
+        20.73,
+        21.42
       ]
     }
   ],
@@ -294,13 +254,12 @@
     {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 104.59,
-      "change": -0.14,
-      "change_pct": -0.14,
+      "price": 104.78,
+      "change": 0.12,
+      "change_pct": 0.12,
       "currency": "USD",
-      "as_of": "2026-12-09T22:12:44Z",
+      "as_of": "2026-12-10T10:36:43Z",
       "spark": [
-        101.65,
         102.23,
         102.91,
         103.17,
@@ -321,19 +280,19 @@
         104.9,
         104.64,
         104.74,
-        104.6
+        104.65,
+        104.78
       ]
     },
     {
       "symbol": "CL=F",
       "name": "Crude oil",
-      "price": 82.35,
-      "change": 0.06,
-      "change_pct": 0.07,
+      "price": 82.34,
+      "change": 0.33,
+      "change_pct": 0.4,
       "currency": "USD",
-      "as_of": "2026-12-09T21:59:57Z",
+      "as_of": "2026-12-10T10:36:43Z",
       "spark": [
-        86.85,
         86.04,
         86.53,
         88.74,
@@ -354,19 +313,19 @@
         83.15,
         81.59,
         82.29,
-        82.35
+        82.01,
+        82.34
       ]
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3858.8,
-      "change": 61.7,
-      "change_pct": 1.62,
+      "price": 3792.9,
+      "change": -8.9,
+      "change_pct": -0.23,
       "currency": "USD",
-      "as_of": "2026-12-09T21:59:59Z",
+      "as_of": "2026-12-10T10:36:30Z",
       "spark": [
-        4114.5,
         4030.2,
         4000.5,
         3885.3,
@@ -387,7 +346,8 @@
         3783.3,
         3784.8,
         3797.1,
-        3858.8
+        3801.8,
+        3792.9
       ]
     }
   ],
@@ -622,15 +582,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50169,
-      "change_24h": 5.88,
-      "change_7d": -16.12,
-      "market_cap": 1009647527089,
-      "volume_24h": 42328758446,
+      "price": 47829,
+      "change_24h": -1.58,
+      "change_7d": -14.49,
+      "market_cap": 962464438944,
+      "volume_24h": 42661082860,
       "spark": [
-        59109.7185,
-        59465.9378,
-        56813.635,
         52859.3824,
         52451.1437,
         52790.9114,
@@ -669,22 +626,22 @@
         47536.7026,
         48145.7211,
         49577.7301,
-        50832.8455
+        50832.8455,
+        49985.45,
+        48955.0355,
+        48678.7346
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1506.19,
-      "change_24h": 5.15,
-      "change_7d": -10.11,
-      "market_cap": 184185051270,
-      "volume_24h": 14500893408,
+      "price": 1464.17,
+      "change_24h": 1.33,
+      "change_7d": -6.82,
+      "market_cap": 179054008611,
+      "volume_24h": 13777078630,
       "spark": [
-        1656.6748,
-        1665.9412,
-        1583.3438,
         1525.9937,
         1546.7979,
         1598.4029,
@@ -723,22 +680,22 @@
         1419.3504,
         1435.3919,
         1474.0162,
-        1505.8249
+        1505.8249,
+        1502.8242,
+        1475.3231,
+        1478.4116
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 62.09,
-      "change_24h": 3.85,
-      "change_7d": -14.41,
-      "market_cap": 36880996362,
-      "volume_24h": 3653224064,
+      "price": 59.65,
+      "change_24h": -1.4,
+      "change_7d": -10.82,
+      "market_cap": 35428836639,
+      "volume_24h": 3903876990,
       "spark": [
-        71.5451,
-        71.2556,
-        67.8089,
         65.0759,
         65.2511,
         67.6722,
@@ -777,22 +734,22 @@
         59.5462,
         60.2171,
         62.0534,
-        61.9252
+        61.9252,
+        61.9552,
+        60.4656,
+        60.8112
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.815138,
-      "change_24h": 3.09,
-      "change_7d": -13.19,
-      "market_cap": 51980236800,
-      "volume_24h": 1927062127,
+      "price": 0.797246,
+      "change_24h": -0.54,
+      "change_7d": -11.05,
+      "market_cap": 50821752886,
+      "volume_24h": 1940047975,
       "spark": [
-        0.9331,
-        0.9321,
-        0.9012,
         0.8767,
         0.8661,
         0.86,
@@ -831,22 +788,22 @@
         0.787,
         0.7964,
         0.806,
-        0.8097
+        0.8097,
+        0.8152,
+        0.8021,
+        0.8129
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 454.7,
-      "change_24h": 1.57,
-      "change_7d": -19.57,
-      "market_cap": 59802546226,
-      "volume_24h": 837000879,
+      "price": 444.66,
+      "change_24h": -1.14,
+      "change_7d": -16.96,
+      "market_cap": 58476906845,
+      "volume_24h": 833092091,
       "spark": [
-        561.4309,
-        562.8812,
-        541.4476,
         515.3123,
         510.4705,
         514.1908,
@@ -885,22 +842,22 @@
         446.1518,
         447.6573,
         456.6818,
-        459.4422
+        459.4422,
+        454.4111,
+        447.9112,
+        448.491
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04908877,
-      "change_24h": 0.84,
-      "change_7d": -16.59,
-      "market_cap": 7713401633,
-      "volume_24h": 496057854,
+      "price": 0.04799107,
+      "change_24h": -1.82,
+      "change_7d": -14.01,
+      "market_cap": 7538996374,
+      "volume_24h": 533493766,
       "spark": [
-        0.0584,
-        0.0582,
-        0.0559,
         0.0541,
         0.0544,
         0.0557,
@@ -939,40 +896,307 @@
         0.0482,
         0.0485,
         0.0493,
-        0.0491
+        0.0491,
+        0.0491,
+        0.0482,
+        0.0486
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1826915188468.159,
-    "market_cap_change_24h": 1.1,
+    "total_market_cap": 1737578478228.5632,
+    "market_cap_change_24h": -2.95,
     "btc_dominance": 55.3
   },
   "fear_greed": {
     "value": 5,
     "label": "Extreme Fear",
-    "week_ago": 12
+    "week_ago": 13
   },
   "news": [
     {
-      "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "title": "Assassin\u2019s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
       "source": "CNBC",
-      "published": "2026-12-09T22:21:05Z",
+      "published": "2026-12-10T10:45:21Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+      "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T10:42:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+      "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T10:26:36Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T10:16:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+      "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T10:09:00Z",
       "topic": "markets",
       "tags": [
-        "Regulation & legal"
+        "Rates & central banks"
       ],
+      "watch": false
+    },
+    {
+      "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+      "url": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T10:03:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Is AI finally catching up to Photoshop? Adobe\u2019s weak 2027 revenue outlook sends the stock tumbling.",
+      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T10:02:00Z",
+      "topic": "markets",
+      "tags": [
+        "Earnings"
+      ],
+      "watch": false
+    },
+    {
+      "title": "EU Council and Parliament reach agreement on digital euro rules",
+      "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T09:54:53Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-10T09:51:53Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double \u2014 as analyst says SpaceX is mystery client",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T09:28:00Z",
+      "topic": "markets",
+      "tags": [
+        "Earnings"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "source": "CNBC",
+      "published": "2026-12-10T09:16:23Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine \u2014 what makes it so deadly?",
+      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "source": "CNBC",
+      "published": "2026-12-10T07:55:47Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "source": "CNBC",
+      "published": "2026-12-10T07:24:51Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "source": "CNBC",
+      "published": "2026-12-10T07:18:01Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "source": "CNBC",
+      "published": "2026-12-10T06:34:35Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T06:00:00Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "TSMC\u2019s November sales jump as AI chip demand stays strong",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "source": "CNBC",
+      "published": "2026-12-10T05:56:26Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "source": "CNBC",
+      "published": "2026-12-10T05:47:09Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "source": "CNBC",
+      "published": "2026-12-10T05:41:52Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T03:03:46Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T02:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-10T01:45:00Z",
+      "topic": "markets",
+      "tags": [],
       "watch": false
     },
     {
       "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
       "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "2026-12-09T22:15:00Z",
+      "published": "2026-12-10T01:05:00Z",
       "topic": "markets",
       "tags": [],
       "watch": false
+    },
+    {
+      "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
+      "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-10T01:03:24Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already \u2018postquantum resilient\u2019",
+      "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-09T23:24:00Z",
+      "topic": "markets",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-09T23:10:25Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC",
+      "published": "2026-12-09T22:31:06Z",
+      "topic": "markets",
+      "tags": [
+        "Rates & central banks"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-09T22:23:37Z",
+      "topic": "crypto",
+      "tags": [
+        "Rates & central banks",
+        "Inflation & jobs",
+        "Crypto"
+      ],
+      "watch": true
     },
     {
       "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -986,136 +1210,6 @@
       "watch": false
     },
     {
-      "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-      "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T22:10:00Z",
-      "topic": "markets",
-      "tags": [
-        "Rates & central banks"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Congressional stock trading bans with GOP support up for House votes",
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "source": "CNBC",
-      "published": "2026-12-09T22:04:49Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "source": "CNBC",
-      "published": "2026-12-09T22:01:47Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "How Lowe's plans to gain more market share in a slow housing market",
-      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-      "source": "CNBC",
-      "published": "2026-12-09T22:00:43Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
-      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:55:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-      "source": "CNBC",
-      "published": "2026-12-09T21:54:43Z",
-      "topic": "markets",
-      "tags": [
-        "Regulation & legal"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:48:00Z",
-      "topic": "markets",
-      "tags": [
-        "Earnings"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Microsoft security chief says frontier AI labs won\u2019t win the cybersecurity battle",
-      "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:41:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-      "source": "CNBC",
-      "published": "2026-12-09T21:40:03Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "source": "CNBC",
-      "published": "2026-12-09T21:38:45Z",
-      "topic": "markets",
-      "tags": [
-        "Inflation & jobs"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "source": "CNBC",
-      "published": "2026-12-09T21:38:39Z",
-      "topic": "markets",
-      "tags": [
-        "Earnings"
-      ],
-      "watch": true
-    },
-    {
-      "title": "Micron\u2019s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-      "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:36:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:23:00Z",
-      "topic": "markets",
-      "tags": [
-        "Rates & central banks",
-        "Inflation & jobs"
-      ],
-      "watch": true
-    },
-    {
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
       "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -1123,55 +1217,6 @@
       "topic": "crypto",
       "tags": [
         "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-      "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-      "source": "CNBC",
-      "published": "2026-12-09T21:17:47Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "url": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:06:00Z",
-      "topic": "markets",
-      "tags": [
-        "Inflation & jobs"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
-      "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:03:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-09T21:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "source": "CNBC",
-      "published": "2026-12-09T20:57:44Z",
-      "topic": "markets",
-      "tags": [
-        "Rates & central banks"
       ],
       "watch": false
     },
@@ -1222,90 +1267,12 @@
       "watch": false
     },
     {
-      "title": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
-      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T18:50:41Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-      "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T18:21:30Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Wall Street already has the customers crypto wants",
-      "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T17:21:03Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T16:27:50Z",
-      "topic": "crypto",
-      "tags": [
-        "Rates & central banks",
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T14:41:15Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
       "source": "CNBC",
       "published": "2026-12-09T14:35:28Z",
       "topic": "markets",
       "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines",
-      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T14:16:46Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Bitcoin\u2019s race to post-quantum and post-AI: Will it upgrade in time?",
-      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-09T13:30:00Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
       "watch": false
     },
     {
@@ -1347,17 +1314,6 @@
       "topic": "markets",
       "tags": [
         "Rates & central banks"
-      ],
-      "watch": false
-    },
-    {
-      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "source": "CNBC",
-      "published": "2026-12-07T00:52:54Z",
-      "topic": "markets",
-      "tags": [
-        "Geopolitics & trade"
       ],
       "watch": false
     }
