@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T13:07:55Z",
-  "next_update_at": "2026-12-19T13:37:55Z",
+  "generated_at": "2026-12-19T17:51:54Z",
+  "next_update_at": "2026-12-19T18:21:54Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin +6.8% over 24h, Ethereum +9.1%. Crypto Fear & Greed: 12 (Extreme Fear). 4 of 41 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin +2.5% over 24h, Ethereum +3.1%. Crypto Fear & Greed: 12 (Extreme Fear). 4 of 42 recent headlines are flagged as possible market movers.",
   "calendar": [],
   "indices": [
     {
@@ -530,13 +530,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47222,
-      "change_24h": 6.76,
-      "change_7d": -1.05,
-      "market_cap": 950324790484,
-      "volume_24h": 28145889251,
+      "price": 46801,
+      "change_24h": 2.5,
+      "change_7d": -1.98,
+      "market_cap": 941849423416,
+      "volume_24h": 21858322028,
       "spark": [
-        47745.8836,
         47959.8562,
         47802.2996,
         47720.2561,
@@ -577,20 +576,20 @@
         45616.1173,
         46217.1685,
         46878.3893,
-        47002.71
+        47002.71,
+        47165.3201
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1562.48,
-      "change_24h": 9.1,
-      "change_7d": 6.7,
-      "market_cap": 191108197360,
-      "volume_24h": 12338022936,
+      "price": 1542.14,
+      "change_24h": 3.09,
+      "change_7d": 6.09,
+      "market_cap": 188630473108,
+      "volume_24h": 9397943674,
       "spark": [
-        1466.1025,
         1465.8226,
         1462.7572,
         1463.5804,
@@ -631,20 +630,20 @@
         1496.2069,
         1542.1267,
         1555.6412,
-        1567.4829
+        1567.4829,
+        1561.8349
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.32,
-      "change_24h": 9.53,
-      "change_7d": 3.81,
-      "market_cap": 35928596844,
-      "volume_24h": 3571143707,
+      "price": 59.41,
+      "change_24h": 3.63,
+      "change_7d": 3.78,
+      "market_cap": 35394520749,
+      "volume_24h": 2876723165,
       "spark": [
-        57.9184,
         57.8913,
         57.5047,
         57.3171,
@@ -685,20 +684,20 @@
         57.2559,
         59.0321,
         59.6723,
-        60.3224
+        60.3224,
+        60.2142
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.797244,
-      "change_24h": 5.56,
-      "change_7d": 1.86,
-      "market_cap": 50817593320,
-      "volume_24h": 1684001651,
+      "price": 0.786394,
+      "change_24h": 2.79,
+      "change_7d": 1.35,
+      "market_cap": 50129929125,
+      "volume_24h": 1318783463,
       "spark": [
-        0.784,
         0.7859,
         0.7811,
         0.7808,
@@ -739,20 +738,20 @@
         0.7688,
         0.7798,
         0.7907,
-        0.796
+        0.796,
+        0.7961
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 455.17,
-      "change_24h": 5.19,
-      "change_7d": 1.1,
-      "market_cap": 59853010899,
-      "volume_24h": 480799404,
+      "price": 450.24,
+      "change_24h": 1.84,
+      "change_7d": 0.63,
+      "market_cap": 59209713344,
+      "volume_24h": 399132975,
       "spark": [
-        450.7056,
         451.0753,
         450.4535,
         451.2745,
@@ -793,20 +792,20 @@
         442.8921,
         447.2285,
         452.2561,
-        454.9735
+        454.9735,
+        454.7906
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.050079,
-      "change_24h": 9.49,
-      "change_7d": 4.82,
-      "market_cap": 7871887603,
-      "volume_24h": 436722886,
+      "price": 0.04946756,
+      "change_24h": 4.96,
+      "change_7d": 4.71,
+      "market_cap": 7776525917,
+      "volume_24h": 395606129,
       "spark": [
-        0.0477,
         0.0479,
         0.0476,
         0.0478,
@@ -847,14 +846,15 @@
         0.0475,
         0.0487,
         0.0493,
-        0.0502
+        0.0502,
+        0.0499
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1776846745745.9788,
-    "market_cap_change_24h": 2.22,
-    "btc_dominance": 53.5
+    "total_market_cap": 1753997742604.5078,
+    "market_cap_change_24h": -0.65,
+    "btc_dominance": 53.4
   },
   "fear_greed": {
     "value": 12,
@@ -862,6 +862,125 @@
     "week_ago": 7
   },
   "news": [
+    {
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "source": "CNBC",
+      "published": "2026-12-19T15:30:01Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T15:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T15:13:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T15:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T15:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money",
+      "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T15:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "source": "CNBC",
+      "published": "2026-12-19T14:59:19Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table",
+      "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "source": "CNBC",
+      "published": "2026-12-19T14:30:01Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T14:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T14:00:00Z",
+      "topic": "markets",
+      "tags": [
+        "Inflation & jobs"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
+      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T13:31:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
+      "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T13:20:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "source": "CNBC",
+      "published": "2026-12-19T13:10:02Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
     {
       "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
       "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
@@ -890,28 +1009,10 @@
       "watch": false
     },
     {
-      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
-      "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T12:30:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
       "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
       "source": "CNBC",
       "published": "2026-12-19T12:00:01Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "source": "CNBC",
-      "published": "2026-12-19T09:46:52Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -935,33 +1036,6 @@
       "watch": false
     },
     {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T00:15:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T23:45:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T23:32:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
       "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
       "source": "CNBC",
@@ -971,28 +1045,10 @@
       "watch": false
     },
     {
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T23:12:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "source": "CNBC",
       "published": "2026-12-18T22:43:03Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "source": "CNBC",
-      "published": "2026-12-18T22:13:40Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -1010,15 +1066,6 @@
       "watch": false
     },
     {
-      "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T22:01:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -1027,35 +1074,6 @@
       "tags": [
         "Crypto"
       ],
-      "watch": false
-    },
-    {
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "source": "CNBC",
-      "published": "2026-12-18T21:47:27Z",
-      "topic": "markets",
-      "tags": [
-        "Regulation & legal"
-      ],
-      "watch": false
-    },
-    {
-      "title": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
-      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T21:47:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T21:37:00Z",
-      "topic": "markets",
-      "tags": [],
       "watch": false
     },
     {
@@ -1089,15 +1107,6 @@
       "tags": [
         "Crypto"
       ],
-      "watch": false
-    },
-    {
-      "title": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
-      "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-18T20:47:00Z",
-      "topic": "markets",
-      "tags": [],
       "watch": false
     },
     {
