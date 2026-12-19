@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T17:51:54Z",
-  "next_update_at": "2026-12-19T18:21:54Z",
+  "generated_at": "2026-12-19T21:11:12Z",
+  "next_update_at": "2026-12-19T21:41:12Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin +2.5% over 24h, Ethereum +3.1%. Crypto Fear & Greed: 12 (Extreme Fear). 4 of 42 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin +3.8% over 24h, Ethereum +4.4%. Crypto Fear & Greed: 12 (Extreme Fear). 4 of 42 recent headlines are flagged as possible market movers.",
   "calendar": [],
   "indices": [
     {
@@ -530,13 +530,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46801,
-      "change_24h": 2.5,
-      "change_7d": -1.98,
-      "market_cap": 941849423416,
-      "volume_24h": 21858322028,
+      "price": 47223,
+      "change_24h": 3.75,
+      "change_7d": -1.66,
+      "market_cap": 950067426980,
+      "volume_24h": 21610230108,
       "spark": [
-        47959.8562,
         47802.2996,
         47720.2561,
         48087.8096,
@@ -577,20 +576,20 @@
         46217.1685,
         46878.3893,
         47002.71,
-        47165.3201
+        47165.3201,
+        47151.355
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1542.14,
-      "change_24h": 3.09,
-      "change_7d": 6.09,
-      "market_cap": 188630473108,
-      "volume_24h": 9397943674,
+      "price": 1557.87,
+      "change_24h": 4.38,
+      "change_7d": 5.8,
+      "market_cap": 190516812971,
+      "volume_24h": 9453835837,
       "spark": [
-        1465.8226,
         1462.7572,
         1463.5804,
         1474.3264,
@@ -631,20 +630,20 @@
         1542.1267,
         1555.6412,
         1567.4829,
-        1561.8349
+        1561.8349,
+        1561.4011
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.41,
-      "change_24h": 3.63,
-      "change_7d": 3.78,
-      "market_cap": 35394520749,
-      "volume_24h": 2876723165,
+      "price": 60.26,
+      "change_24h": 5.55,
+      "change_7d": 3.85,
+      "market_cap": 35889172945,
+      "volume_24h": 2746107231,
       "spark": [
-        57.8913,
         57.5047,
         57.3171,
         57.8336,
@@ -685,20 +684,20 @@
         59.0321,
         59.6723,
         60.3224,
-        60.2142
+        60.2142,
+        60.1743
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.786394,
-      "change_24h": 2.79,
-      "change_7d": 1.35,
-      "market_cap": 50129929125,
-      "volume_24h": 1318783463,
+      "price": 0.793514,
+      "change_24h": 3.54,
+      "change_7d": 1.01,
+      "market_cap": 50559454075,
+      "volume_24h": 1304434298,
       "spark": [
-        0.7859,
         0.7811,
         0.7808,
         0.7843,
@@ -739,20 +738,20 @@
         0.7798,
         0.7907,
         0.796,
-        0.7961
+        0.7961,
+        0.7969
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 450.24,
-      "change_24h": 1.84,
-      "change_7d": 0.63,
-      "market_cap": 59209713344,
-      "volume_24h": 399132975,
+      "price": 454.71,
+      "change_24h": 2.94,
+      "change_7d": 0.5,
+      "market_cap": 59787554527,
+      "volume_24h": 392848008,
       "spark": [
-        451.0753,
         450.4535,
         451.2745,
         454.8018,
@@ -793,20 +792,20 @@
         447.2285,
         452.2561,
         454.9735,
-        454.7906
+        454.7906,
+        455.1186
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04946756,
-      "change_24h": 4.96,
-      "change_7d": 4.71,
-      "market_cap": 7776525917,
-      "volume_24h": 395606129,
+      "price": 0.04988384,
+      "change_24h": 5.27,
+      "change_7d": 3.95,
+      "market_cap": 7839321177,
+      "volume_24h": 394778533,
       "spark": [
-        0.0479,
         0.0476,
         0.0478,
         0.0482,
@@ -847,13 +846,14 @@
         0.0487,
         0.0493,
         0.0502,
-        0.0499
+        0.0499,
+        0.0502
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1753997742604.5078,
-    "market_cap_change_24h": -0.65,
+    "total_market_cap": 1769555794633.515,
+    "market_cap_change_24h": -0.6,
     "btc_dominance": 53.4
   },
   "fear_greed": {
@@ -862,6 +862,60 @@
     "week_ago": 7
   },
   "news": [
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T20:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T20:15:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T20:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Why cybersecurity stocks are a \u2018contra-AI trade\u2019 built to win in almost any scenario, according to BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T19:31:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-19T19:31:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC",
+      "published": "2026-12-19T18:19:58Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
     {
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert\u2014here's how to handle it",
       "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
@@ -872,16 +926,7 @@
       "watch": false
     },
     {
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T15:30:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
       "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published": "2026-12-19T15:13:00Z",
@@ -892,15 +937,6 @@
     {
       "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T15:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published": "2026-12-19T15:00:00Z",
       "topic": "markets",
@@ -955,24 +991,6 @@
       "watch": false
     },
     {
-      "title": "Why this bond-market indicator suggests the stock market\u2019s selloff has further to go",
-      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T13:31:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Wall Street\u2019s new \u2018chipdollar\u2019 theory \u2014 that AI is fueling the dollar \u2014 has one fatal flaw",
-      "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T13:20:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
       "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
       "source": "CNBC",
@@ -1000,15 +1018,6 @@
       "watch": false
     },
     {
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-19T13:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
       "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
       "source": "CNBC",
@@ -1031,15 +1040,6 @@
       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "source": "CNBC",
       "published": "2026-12-19T04:28:46Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
-      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "source": "CNBC",
-      "published": "2026-12-18T23:14:06Z",
       "topic": "markets",
       "tags": [],
       "watch": false
