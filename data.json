@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T19:59:00Z",
-  "next_update_at": "2026-12-20T20:29:00Z",
+  "generated_at": "2026-12-20T23:26:35Z",
+  "next_update_at": "2026-12-20T23:56:35Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin -0.0% over 24h, Ethereum +0.8%. Crypto Fear & Greed: 13 (Extreme Fear). 3 of 35 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 +1.46%, Nasdaq +1.92%, Dow Jones +1.23% at the last close or live price. VIX is 17.4 (calm). Biggest watchlist move: Tesla +4.60%. Bitcoin -1.4% over 24h, Ethereum -1.4%. Crypto Fear & Greed: 13 (Extreme Fear). 2 of 34 recent headlines are flagged as possible market movers.",
   "calendar": [
     {
       "title": "CB Consumer Confidence",
@@ -254,11 +254,11 @@
     {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 106.44,
-      "change": 0.39,
-      "change_pct": 0.37,
+      "price": 106.39,
+      "change": 0.1,
+      "change_pct": 0.1,
       "currency": "USD",
-      "as_of": "2026-12-18T21:59:58Z",
+      "as_of": "2026-12-20T23:16:33Z",
       "spark": [
         103.81,
         104.32,
@@ -279,17 +279,18 @@
         105.72,
         106.62,
         106.05,
-        106.29
+        106.29,
+        106.39
       ]
     },
     {
       "symbol": "CL=F",
       "name": "Crude oil",
-      "price": 80.69,
-      "change": -0.82,
-      "change_pct": -1.01,
+      "price": 81.03,
+      "change": -0.22,
+      "change_pct": -0.27,
       "currency": "USD",
-      "as_of": "2026-12-18T21:59:53Z",
+      "as_of": "2026-12-20T23:16:32Z",
       "spark": [
         83.98,
         80.17,
@@ -310,17 +311,18 @@
         76.08,
         78.34,
         81.51,
-        80.69
+        81.25,
+        81.03
       ]
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3677.9,
-      "change": -56.7,
-      "change_pct": -1.52,
+      "price": 3686.8,
+      "change": 8.9,
+      "change_pct": 0.24,
       "currency": "USD",
-      "as_of": "2026-12-18T21:59:56Z",
+      "as_of": "2026-12-20T23:16:25Z",
       "spark": [
         3515.4,
         3651.4,
@@ -341,7 +343,8 @@
         3738.1,
         3638.8,
         3734.6,
-        3677.9
+        3677.9,
+        3686.8
       ]
     }
   ],
@@ -576,13 +579,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46894,
-      "change_24h": -0.02,
-      "change_7d": -2.31,
-      "market_cap": 943711971704,
-      "volume_24h": 16491938208,
+      "price": 46366,
+      "change_24h": -1.44,
+      "change_7d": -4.04,
+      "market_cap": 932967521609,
+      "volume_24h": 17007925530,
       "spark": [
-        47973.045,
         47804.5193,
         47655.8216,
         47437.583,
@@ -623,20 +625,20 @@
         46628.7061,
         46500.2921,
         46354.2525,
-        46139.7898
+        46139.7898,
+        46849.9363
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1555.71,
-      "change_24h": 0.78,
-      "change_7d": 5.04,
-      "market_cap": 190295338004,
-      "volume_24h": 6282172525,
+      "price": 1537.38,
+      "change_24h": -1.37,
+      "change_7d": 3.29,
+      "market_cap": 188004137408,
+      "volume_24h": 6529338244,
       "spark": [
-        1477.1327,
         1473.3791,
         1480.9021,
         1482.9678,
@@ -677,20 +679,20 @@
         1549.0068,
         1546.2608,
         1546.2512,
-        1523.3917
+        1523.3917,
+        1551.9384
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.37,
-      "change_24h": 0.96,
-      "change_7d": 4.43,
-      "market_cap": 35973168979,
-      "volume_24h": 1730065614,
+      "price": 59.3,
+      "change_24h": -1.41,
+      "change_7d": 1.63,
+      "market_cap": 35329712919,
+      "volume_24h": 1837268128,
       "spark": [
-        57.7522,
         57.6293,
         57.7226,
         57.8558,
@@ -731,20 +733,20 @@
         59.5006,
         59.4691,
         59.6008,
-        59.9315
+        59.9315,
+        60.4182
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.788883,
-      "change_24h": -0.17,
-      "change_7d": 0.16,
-      "market_cap": 50288646132,
-      "volume_24h": 796711099,
+      "price": 0.776995,
+      "change_24h": -1.95,
+      "change_7d": -2.31,
+      "market_cap": 49509648470,
+      "volume_24h": 854196795,
       "spark": [
-        0.7891,
         0.7862,
         0.7883,
         0.7854,
@@ -785,20 +787,20 @@
         0.782,
         0.7818,
         0.7818,
-        0.7798
+        0.7798,
+        0.7897
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 453.69,
-      "change_24h": 0.31,
-      "change_7d": 0.59,
-      "market_cap": 59663457288,
-      "volume_24h": 267206825,
+      "price": 450.31,
+      "change_24h": -0.62,
+      "change_7d": -0.77,
+      "market_cap": 59213998680,
+      "volume_24h": 275997604,
       "spark": [
-        450.305,
         450.1096,
         449.979,
         447.0508,
@@ -839,20 +841,20 @@
         449.5633,
         450.7904,
         450.4555,
-        447.8063
+        447.8063,
+        453.2386
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04960539,
-      "change_24h": -0.23,
-      "change_7d": 3.54,
-      "market_cap": 7798194451,
-      "volume_24h": 316872881,
+      "price": 0.04873758,
+      "change_24h": -2.63,
+      "change_7d": 0.89,
+      "market_cap": 7660203070,
+      "volume_24h": 334298331,
       "spark": [
-        0.048,
         0.0479,
         0.0482,
         0.0481,
@@ -893,14 +895,15 @@
         0.0493,
         0.0496,
         0.0498,
-        0.049
+        0.049,
+        0.0498
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1734353031750.9648,
-    "market_cap_change_24h": -4.5,
-    "btc_dominance": 54.3
+    "total_market_cap": 1721550849918.1008,
+    "market_cap_change_24h": -5.97,
+    "btc_dominance": 54.2
   },
   "fear_greed": {
     "value": 13,
@@ -909,10 +912,10 @@
   },
   "news": [
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "source": "CNBC",
-      "published": "2026-12-20T19:30:58Z",
+      "published": "2026-12-20T22:39:30Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -921,7 +924,16 @@
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "source": "CNBC",
-      "published": "2026-12-20T19:06:43Z",
+      "published": "2026-12-20T20:06:14Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "CNBC",
+      "published": "2026-12-20T19:30:58Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -1054,15 +1066,6 @@
       "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
       "source": "CNBC",
       "published": "2026-12-20T13:08:38Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "source": "CNBC",
-      "published": "2026-12-20T13:04:02Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -1243,18 +1246,6 @@
         "Rates & central banks"
       ],
       "watch": false
-    },
-    {
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-      "source": "Federal Reserve",
-      "published": "2026-12-17T20:30:00Z",
-      "topic": "macro",
-      "tags": [
-        "Rates & central banks",
-        "Regulation & legal"
-      ],
-      "watch": true
     }
   ],
   "errors": [
