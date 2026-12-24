@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T21:31:23Z",
-  "next_update_at": "2026-12-23T22:01:23Z",
+  "generated_at": "2026-12-24T01:50:19Z",
+  "next_update_at": "2026-12-24T02:20:19Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.40%, Nasdaq +0.05%, Dow Jones +0.62% at the last close or live price. VIX is 15.7 (calm). Biggest watchlist move: Amazon +1.34%. Bitcoin -1.9% over 24h, Ethereum -1.4%. Crypto Fear & Greed: 10 (Extreme Fear). 3 of 37 recent headlines are flagged as possible market movers. High-impact events today (UTC): Core PCE Price Index m/m; Final GDP q/q.",
+  "snapshot": "US stocks: S&P 500 +0.82%, Nasdaq +1.14%, Dow Jones +0.65% at the last close or live price. VIX is 15.7 (calm). Biggest watchlist move: Amazon +1.34%. Bitcoin +0.0% over 24h, Ethereum +0.7%. Crypto Fear & Greed: 13 (Extreme Fear). 3 of 37 recent headlines are flagged as possible market movers. High-impact events today (UTC): BOJ Gov Ueda Speaks.",
   "calendar": [
     {
       "title": "Core PCE Price Index m/m",
@@ -50,10 +50,10 @@
       "symbol": "^GSPC",
       "name": "S&P 500",
       "price": 7378.44,
-      "change": 29.28,
-      "change_pct": 0.4,
+      "change": 60.37,
+      "change_pct": 0.82,
       "currency": "USD",
-      "as_of": "2026-12-23T21:20:01Z",
+      "as_of": "2026-12-23T21:31:24Z",
       "spark": [
         7201.09,
         7182.78,
@@ -74,6 +74,7 @@
         7196.6,
         7301.33,
         7349.16,
+        7318.07,
         7378.44
       ]
     },
@@ -81,10 +82,10 @@
       "symbol": "^IXIC",
       "name": "Nasdaq",
       "price": 25028.96,
-      "change": 11.68,
-      "change_pct": 0.05,
+      "change": 282.98,
+      "change_pct": 1.14,
       "currency": "USD",
-      "as_of": "2026-12-23T21:31:19Z",
+      "as_of": "2026-12-23T22:15:59Z",
       "spark": [
         23733.54,
         23585.8,
@@ -105,6 +106,7 @@
         24420.18,
         24888.18,
         25017.28,
+        24745.98,
         25028.96
       ]
     },
@@ -112,10 +114,10 @@
       "symbol": "^DJI",
       "name": "Dow Jones",
       "price": 50106.46,
-      "change": 306.63,
-      "change_pct": 0.62,
+      "change": 325.23,
+      "change_pct": 0.65,
       "currency": "USD",
-      "as_of": "2026-12-23T21:20:01Z",
+      "as_of": "2026-12-23T21:35:03Z",
       "spark": [
         50018.7,
         50182.95,
@@ -136,6 +138,7 @@
         48973.79,
         49574.63,
         49799.83,
+        49781.23,
         50106.46
       ]
     },
@@ -143,10 +146,10 @@
       "symbol": "^RUT",
       "name": "Russell 2000",
       "price": 2688.78,
-      "change": -6.88,
-      "change_pct": -0.26,
+      "change": 11.91,
+      "change_pct": 0.44,
       "currency": "USD",
-      "as_of": "2026-12-23T21:03:15Z",
+      "as_of": "2026-12-23T21:30:08Z",
       "spark": [
         2684.94,
         2704.06,
@@ -167,6 +170,7 @@
         2667.86,
         2687.17,
         2695.66,
+        2676.87,
         2688.78
       ]
     },
@@ -174,8 +178,8 @@
       "symbol": "^VIX",
       "name": "VIX (fear gauge)",
       "price": 15.68,
-      "change": -1.32,
-      "change_pct": -7.76,
+      "change": -1.67,
+      "change_pct": -9.63,
       "currency": "USD",
       "as_of": "2026-12-23T21:15:01Z",
       "spark": [
@@ -200,6 +204,7 @@
         20.38,
         17.39,
         17.0,
+        17.35,
         15.68
       ]
     }
@@ -210,7 +215,7 @@
       "name": "US 10Y yield",
       "price": 5.03,
       "change": 0.02,
-      "change_pct": 0.36,
+      "change_pct": 0.34,
       "currency": "USD",
       "as_of": "2026-12-23T19:59:56Z",
       "spark": [
@@ -234,17 +239,18 @@
         4.97,
         4.98,
         5.01,
+        5.01,
         5.03
       ]
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 106.34,
-      "change": 0.18,
-      "change_pct": 0.17,
+      "price": 106.31,
+      "change": 0.2,
+      "change_pct": 0.19,
       "currency": "USD",
-      "as_of": "2026-12-23T21:21:21Z",
+      "as_of": "2026-12-24T01:40:16Z",
       "spark": [
         104.32,
         103.81,
@@ -266,17 +272,18 @@
         106.05,
         106.29,
         106.16,
-        106.34
+        106.11,
+        106.31
       ]
     },
     {
       "symbol": "CL=F",
       "name": "Crude oil",
-      "price": 81.26,
-      "change": -3.08,
-      "change_pct": -3.65,
+      "price": 81.34,
+      "change": 0.05,
+      "change_pct": 0.06,
       "currency": "USD",
-      "as_of": "2026-12-23T21:21:14Z",
+      "as_of": "2026-12-24T01:40:11Z",
       "spark": [
         80.17,
         82.05,
@@ -299,17 +306,18 @@
         81.25,
         81.94,
         84.34,
-        81.26
+        81.29,
+        81.34
       ]
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3637.4,
-      "change": 30.1,
-      "change_pct": 0.83,
+      "price": 3629.5,
+      "change": 10.9,
+      "change_pct": 0.3,
       "currency": "USD",
-      "as_of": "2026-12-23T21:21:17Z",
+      "as_of": "2026-12-24T01:40:13Z",
       "spark": [
         3651.4,
         3561.9,
@@ -332,7 +340,8 @@
         3677.9,
         3635.9,
         3607.3,
-        3637.4
+        3618.6,
+        3629.5
       ]
     }
   ],
@@ -365,7 +374,7 @@
         328.73,
         337.76,
         342.01,
-        342.43
+        341.54
       ]
     },
     {
@@ -396,7 +405,7 @@
         439.2,
         452.15,
         458.76,
-        460.21
+        458.91
       ]
     },
     {
@@ -427,7 +436,7 @@
         137.77,
         141.22,
         141.44,
-        140.81
+        134.93
       ]
     },
     {
@@ -458,7 +467,7 @@
         259.43,
         264.38,
         269.62,
-        273.24
+        272.83
       ]
     },
     {
@@ -489,7 +498,7 @@
         279.92,
         282.49,
         290.16,
-        289.42
+        289.92
       ]
     },
     {
@@ -520,7 +529,7 @@
         703.8,
         712.46,
         722.49,
-        730.22
+        732.04
       ]
     },
     {
@@ -551,7 +560,7 @@
         376.03,
         393.33,
         391.54,
-        394.02
+        392.16
       ]
     }
   ],
@@ -560,13 +569,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 46892,
-      "change_24h": -1.86,
-      "change_7d": 7.68,
-      "market_cap": 943478965408,
-      "volume_24h": 30167074263,
+      "price": 47082,
+      "change_24h": 0.01,
+      "change_7d": 6.7,
+      "market_cap": 947442898786,
+      "volume_24h": 23412882737,
       "spark": [
-        43786.1374,
         44308.1328,
         44974.8002,
         44864.1235,
@@ -607,20 +615,20 @@
         47193.7126,
         47240.3193,
         47210.0373,
-        46699.0272
+        46699.0272,
+        47125.8912
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1515.19,
-      "change_24h": -1.41,
-      "change_7d": 12.61,
-      "market_cap": 185282290512,
-      "volume_24h": 10706024658,
+      "price": 1528.14,
+      "change_24h": 0.72,
+      "change_7d": 12.1,
+      "market_cap": 186917734370,
+      "volume_24h": 8562631302,
       "spark": [
-        1353.1177,
         1368.5034,
         1395.432,
         1401.692,
@@ -661,20 +669,20 @@
         1522.149,
         1519.6302,
         1520.8322,
-        1501.3642
+        1501.3642,
+        1520.9226
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 58.71,
-      "change_24h": -3.08,
-      "change_7d": 10.12,
-      "market_cap": 35002544774,
-      "volume_24h": 3506508818,
+      "price": 59.03,
+      "change_24h": 0.49,
+      "change_7d": 8.69,
+      "market_cap": 35209573308,
+      "volume_24h": 2940092246,
       "spark": [
-        53.8822,
         54.3763,
         55.4798,
         56.1894,
@@ -715,20 +723,20 @@
         58.5986,
         58.9952,
         59.0633,
-        58.5507
+        58.5507,
+        59.2049
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.768972,
-      "change_24h": -1.18,
-      "change_7d": 5.53,
-      "market_cap": 49003705051,
-      "volume_24h": 1500989492,
+      "price": 0.774115,
+      "change_24h": 1.12,
+      "change_7d": 5.35,
+      "market_cap": 49336471140,
+      "volume_24h": 1199247509,
       "spark": [
-        0.7296,
         0.7337,
         0.7433,
         0.7549,
@@ -769,20 +777,20 @@
         0.766,
         0.7696,
         0.7661,
-        0.7616
+        0.7616,
+        0.772
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 452.88,
-      "change_24h": -1.23,
-      "change_7d": 6.6,
-      "market_cap": 59537690911,
-      "volume_24h": 519369852,
+      "price": 453.14,
+      "change_24h": 0.15,
+      "change_7d": 5.19,
+      "market_cap": 59586019120,
+      "volume_24h": 396370154,
       "spark": [
-        426.577,
         430.7306,
         433.1893,
         432.2718,
@@ -823,20 +831,20 @@
         450.7375,
         450.7969,
         451.6438,
-        448.601
+        448.601,
+        454.5441
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04940172,
-      "change_24h": -3.3,
-      "change_7d": 13.44,
-      "market_cap": 7762625644,
-      "volume_24h": 483120279,
+      "price": 0.04965129,
+      "change_24h": 0.01,
+      "change_7d": 12.37,
+      "market_cap": 7804784204,
+      "volume_24h": 375323760,
       "spark": [
-        0.0436,
         0.0442,
         0.045,
         0.0455,
@@ -877,30 +885,176 @@
         0.0495,
         0.0496,
         0.0493,
-        0.0486
+        0.0486,
+        0.0495
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1754768874635.7576,
-    "market_cap_change_24h": -2.99,
+    "total_market_cap": 1760635549955.9902,
+    "market_cap_change_24h": -3.34,
     "btc_dominance": 53.7
   },
   "fear_greed": {
-    "value": 10,
+    "value": 13,
     "label": "Extreme Fear",
-    "week_ago": 6
+    "week_ago": 8
   },
   "news": [
+    {
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T01:28:26Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-24T00:45:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-24T00:45:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "source": "CNBC",
+      "published": "2026-12-24T00:40:47Z",
+      "topic": "markets",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "source": "CNBC",
+      "published": "2026-12-24T00:27:47Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "5 unsettling ways AI could change privacy forever",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-24T00:20:48Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "source": "CNBC",
+      "published": "2026-12-23T23:58:09Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "source": "CNBC",
+      "published": "2026-12-23T22:19:53Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+      "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-23T22:13:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
     {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
       "source": "CNBC",
-      "published": "2026-12-23T21:27:38Z",
+      "published": "2026-12-23T22:12:49Z",
       "topic": "markets",
       "tags": [
         "Geopolitics & trade"
       ],
+      "watch": false
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-23T22:03:00Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-23T22:00:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source": "CNBC",
+      "published": "2026-12-23T21:55:01Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-23T21:44:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "source": "CNBC",
+      "published": "2026-12-23T21:37:12Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-23T21:30:00Z",
+      "topic": "markets",
+      "tags": [],
       "watch": false
     },
     {
@@ -921,15 +1075,6 @@
       "tags": [
         "Crypto"
       ],
-      "watch": false
-    },
-    {
-      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "source": "CNBC",
-      "published": "2026-12-23T21:17:19Z",
-      "topic": "markets",
-      "tags": [],
       "watch": false
     },
     {
@@ -974,66 +1119,10 @@
       "watch": false
     },
     {
-      "title": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T20:54:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "source": "CNBC",
-      "published": "2026-12-23T20:36:29Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
       "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
       "source": "CNBC",
       "published": "2026-12-23T20:23:56Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "source": "CNBC",
-      "published": "2026-12-23T20:22:45Z",
-      "topic": "markets",
-      "tags": [
-        "Geopolitics & trade"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Retailers are patenting tech that could use your data to set in-store prices \u2014 and takes it further online",
-      "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T20:21:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014 alongside these under-the-radar stocks",
-      "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T19:51:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T19:16:00Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -1050,33 +1139,6 @@
       "watch": false
     },
     {
-      "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T19:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T19:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-      "url": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-23T18:47:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
       "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -1088,15 +1150,6 @@
         "Crypto"
       ],
       "watch": true
-    },
-    {
-      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "source": "CNBC",
-      "published": "2026-12-23T17:54:37Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
     },
     {
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -1117,26 +1170,6 @@
       "source": "Cointelegraph",
       "published": "2026-12-23T17:14:51Z",
       "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "source": "CNBC",
-      "published": "2026-12-23T17:10:38Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "source": "CNBC",
-      "published": "2026-12-23T16:40:33Z",
-      "topic": "markets",
       "tags": [
         "Crypto"
       ],
@@ -1187,28 +1220,6 @@
       "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published": "2026-12-23T11:46:08Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T11:00:00Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-23T10:44:56Z",
       "topic": "crypto",
       "tags": [
         "Crypto"
