@@ -1,18 +1,9 @@
 {
-  "generated_at": "2026-12-25T08:54:50Z",
-  "next_update_at": "2026-12-25T09:24:50Z",
+  "generated_at": "2026-12-25T16:29:09Z",
+  "next_update_at": "2026-12-25T16:59:09Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin +4.2% over 24h, Ethereum +1.7%. Crypto Fear & Greed: 15 (Extreme Fear). 1 of 33 recent headlines are flagged as possible market movers.",
-  "calendar": [
-    {
-      "title": "Tokyo Core CPI y/y",
-      "country": "JPY",
-      "time": "2026-12-24T23:30:00Z",
-      "impact": "Medium",
-      "forecast": "3.2%",
-      "previous": "2.9%"
-    }
-  ],
+  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin -0.6% over 24h, Ethereum -0.4%. Crypto Fear & Greed: 15 (Extreme Fear). 2 of 32 recent headlines are flagged as possible market movers.",
+  "calendar": [],
   "indices": [
     {
       "symbol": "^GSPC",
@@ -538,14 +529,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50028,
-      "change_24h": 4.22,
-      "change_7d": 11.64,
-      "market_cap": 1006790309319,
-      "volume_24h": 37800089675,
+      "price": 49376,
+      "change_24h": -0.61,
+      "change_7d": 10.4,
+      "market_cap": 994063283476,
+      "volume_24h": 33611521306,
       "spark": [
-        44772.3545,
-        44472.8583,
         45275.2246,
         45737.3257,
         45715.3626,
@@ -585,21 +574,21 @@
         49340.1986,
         48342.6301,
         49201.9575,
-        49346.6054
+        49346.6054,
+        49881.7235,
+        50321.6021
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1591.72,
-      "change_24h": 1.72,
-      "change_7d": 10.72,
-      "market_cap": 194723004599,
-      "volume_24h": 11943658436,
+      "price": 1574.65,
+      "change_24h": -0.42,
+      "change_7d": 7.51,
+      "market_cap": 192675586286,
+      "volume_24h": 10751744021,
       "spark": [
-        1429.7065,
-        1438.1771,
         1494.2138,
         1497.9926,
         1514.8103,
@@ -639,21 +628,21 @@
         1577.3087,
         1533.1871,
         1560.6416,
-        1564.2349
+        1564.2349,
+        1578.3571,
+        1609.1403
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 61.99,
-      "change_24h": 3.17,
-      "change_7d": 11.27,
-      "market_cap": 36984209189,
-      "volume_24h": 3003881480,
+      "price": 60.92,
+      "change_24h": -1.24,
+      "change_7d": 9.67,
+      "market_cap": 36349454223,
+      "volume_24h": 2497688523,
       "spark": [
-        55.5814,
-        55.2538,
         56.208,
         57.6115,
         57.6882,
@@ -693,21 +682,21 @@
         61.374,
         59.7692,
         61.2083,
-        61.4647
+        61.4647,
+        61.8766,
+        62.3507
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.820298,
-      "change_24h": 3.93,
-      "change_7d": 7.54,
-      "market_cap": 52291230133,
-      "volume_24h": 2572441814,
+      "price": 0.809518,
+      "change_24h": -0.77,
+      "change_7d": 6.41,
+      "market_cap": 51612379919,
+      "volume_24h": 1624294562,
       "spark": [
-        0.7595,
-        0.7593,
         0.7652,
         0.7716,
         0.7702,
@@ -747,21 +736,21 @@
         0.82,
         0.7971,
         0.811,
-        0.8104
+        0.8104,
+        0.8189,
+        0.8296
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 470.36,
-      "change_24h": 1.67,
-      "change_7d": 8.71,
-      "market_cap": 61855589051,
-      "volume_24h": 537768000,
+      "price": 465.42,
+      "change_24h": -0.58,
+      "change_7d": 6.68,
+      "market_cap": 61219355485,
+      "volume_24h": 500284626,
       "spark": [
-        431.7399,
-        432.9628,
         440.8173,
         443.8468,
         442.6383,
@@ -801,21 +790,21 @@
         466.288,
         457.2803,
         463.4483,
-        465.2346
+        465.2346,
+        467.8612,
+        471.0099
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.050707,
-      "change_24h": 0.64,
-      "change_7d": 10.55,
-      "market_cap": 7971293773,
-      "volume_24h": 530805612,
+      "price": 0.050022,
+      "change_24h": -2.06,
+      "change_7d": 8.3,
+      "market_cap": 7865005496,
+      "volume_24h": 479308894,
       "spark": [
-        0.0459,
-        0.0458,
         0.0468,
         0.0475,
         0.0479,
@@ -855,14 +844,16 @@
         0.0509,
         0.0493,
         0.0502,
-        0.0501
+        0.0501,
+        0.0506,
+        0.0509
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1840107023740.8928,
-    "market_cap_change_24h": 0.24,
-    "btc_dominance": 54.6
+    "total_market_cap": 1827724469390.319,
+    "market_cap_change_24h": -2.7,
+    "btc_dominance": 54.5
   },
   "fear_greed": {
     "value": 15,
@@ -871,10 +862,10 @@
   },
   "news": [
     {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-25T08:44:07Z",
+      "published": "2026-12-25T16:04:58Z",
       "topic": "crypto",
       "tags": [
         "Crypto"
@@ -882,10 +873,97 @@
       "watch": false
     },
     {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-25T14:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
       "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published": "2026-12-25T06:00:00Z",
+      "published": "2026-12-25T13:33:38Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T13:31:41Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-25T13:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-25T12:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC",
+      "published": "2026-12-25T12:00:01Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-25T11:30:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate",
+      "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-25T10:05:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T09:42:25Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": true
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T08:44:07Z",
       "topic": "crypto",
       "tags": [
         "Crypto"
@@ -933,24 +1011,6 @@
       "watch": false
     },
     {
-      "title": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-24T22:15:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-24T21:15:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
       "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -978,15 +1038,6 @@
       "watch": false
     },
     {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-24T20:00:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
       "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -1000,24 +1051,6 @@
       "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published": "2026-12-24T19:08:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-24T18:33:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-24T18:24:00Z",
       "topic": "markets",
       "tags": [],
       "watch": false
@@ -1124,49 +1157,6 @@
       "watch": false
     },
     {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T10:56:22Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T09:08:08Z",
-      "topic": "crypto",
-      "tags": [
-        "Geopolitics & trade",
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "source": "CNBC",
-      "published": "2026-12-24T06:41:17Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T04:27:05Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
       "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
       "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
       "source": "CNBC",
@@ -1182,17 +1172,6 @@
       "published": "2026-12-23T15:55:45Z",
       "topic": "markets",
       "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Christmas tree indicator points to cautious consumer spending",
-      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "source": "CNBC",
-      "published": "2026-12-22T15:27:35Z",
-      "topic": "markets",
-      "tags": [
-        "Inflation & jobs"
-      ],
       "watch": false
     }
   ],
