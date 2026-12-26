@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:33:09Z",
-  "next_update_at": "2026-12-25T22:03:09Z",
+  "generated_at": "2026-12-26T01:43:18Z",
+  "next_update_at": "2026-12-26T02:13:18Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin +2.4% over 24h, Ethereum +2.3%. Crypto Fear & Greed: 15 (Extreme Fear). 2 of 32 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin +1.2% over 24h, Ethereum +1.8%. Crypto Fear & Greed: 15 (Extreme Fear). 1 of 32 recent headlines are flagged as possible market movers.",
   "calendar": [],
   "indices": [
     {
@@ -529,13 +529,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49690,
-      "change_24h": 2.42,
-      "change_7d": 7.92,
-      "market_cap": 999985886017,
-      "volume_24h": 28472990497,
+      "price": 50031,
+      "change_24h": 1.23,
+      "change_7d": 9.13,
+      "market_cap": 1006830032450,
+      "volume_24h": 26607943612,
       "spark": [
-        45616.1173,
         46217.1685,
         46878.3893,
         47002.71,
@@ -576,20 +575,20 @@
         49330.3356,
         50045.6574,
         50253.547,
-        49519.5878
+        49519.5878,
+        49373.4682
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1583.24,
-      "change_24h": 2.31,
-      "change_7d": 4.99,
-      "market_cap": 193685367622,
-      "volume_24h": 8981205193,
+      "price": 1592.39,
+      "change_24h": 1.77,
+      "change_7d": 4.83,
+      "market_cap": 194808350379,
+      "volume_24h": 8555083568,
       "spark": [
-        1496.2069,
         1542.1267,
         1555.6412,
         1567.4829,
@@ -630,20 +629,20 @@
         1563.5533,
         1593.0281,
         1608.023,
-        1577.7311
+        1577.7311,
+        1573.0655
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 61.18,
-      "change_24h": 1.41,
-      "change_7d": 5.55,
-      "market_cap": 36499998607,
-      "volume_24h": 2051345047,
+      "price": 61.46,
+      "change_24h": 0.2,
+      "change_7d": 6.17,
+      "market_cap": 36667921468,
+      "volume_24h": 1854206130,
       "spark": [
-        57.2559,
         59.0321,
         59.6723,
         60.3224,
@@ -684,20 +683,20 @@
         61.3065,
         62.0207,
         62.2435,
-        61.03
+        61.03,
+        60.8567
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.816647,
-      "change_24h": 2.03,
-      "change_7d": 5.31,
-      "market_cap": 52058471117,
-      "volume_24h": 1269242141,
+      "price": 0.819019,
+      "change_24h": 0.58,
+      "change_7d": 6.12,
+      "market_cap": 52211857173,
+      "volume_24h": 1021936001,
       "spark": [
-        0.7688,
         0.7798,
         0.7907,
         0.796,
@@ -738,20 +737,20 @@
         0.81,
         0.8202,
         0.8282,
-        0.8134
+        0.8134,
+        0.8127
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 466.4,
-      "change_24h": 1.55,
-      "change_7d": 4.63,
-      "market_cap": 61335413615,
-      "volume_24h": 433203371,
+      "price": 467.47,
+      "change_24h": 0.77,
+      "change_7d": 5.56,
+      "market_cap": 61480311084,
+      "volume_24h": 372737355,
       "spark": [
-        442.8921,
         447.2285,
         452.2561,
         454.9735,
@@ -792,20 +791,20 @@
         464.5122,
         470.1761,
         471.732,
-        466.5425
+        466.5425,
+        464.4628
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.050034,
-      "change_24h": 0.9,
-      "change_7d": 4.59,
-      "market_cap": 7865554613,
-      "volume_24h": 418190505,
+      "price": 0.050327,
+      "change_24h": 0.49,
+      "change_7d": 4.77,
+      "market_cap": 7910297504,
+      "volume_24h": 368311767,
       "spark": [
-        0.0475,
         0.0487,
         0.0493,
         0.0502,
@@ -846,21 +845,33 @@
         0.05,
         0.0507,
         0.0509,
-        0.0501
+        0.0501,
+        0.0497
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1837037955015.8296,
-    "market_cap_change_24h": -1.08,
-    "btc_dominance": 54.5
+    "total_market_cap": 1843292943247.0532,
+    "market_cap_change_24h": -1.62,
+    "btc_dominance": 54.6
   },
   "fear_greed": {
     "value": 15,
     "label": "Extreme Fear",
-    "week_ago": 10
+    "week_ago": 12
   },
   "news": [
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2026-12-25T21:50:46Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
     {
       "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -1105,17 +1116,6 @@
       "topic": "markets",
       "tags": [],
       "watch": false
-    },
-    {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-24T16:26:00Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": true
     },
     {
       "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
