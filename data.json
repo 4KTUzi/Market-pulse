@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T19:40:14Z",
-  "next_update_at": "2026-12-26T20:10:14Z",
+  "generated_at": "2026-12-26T23:36:45Z",
+  "next_update_at": "2026-12-27T00:06:45Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin -0.0% over 24h, Ethereum +0.2%. Crypto Fear & Greed: 15 (Extreme Fear). 1 of 31 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin -1.2% over 24h, Ethereum -0.6%. Crypto Fear & Greed: 15 (Extreme Fear). 1 of 31 recent headlines are flagged as possible market movers.",
   "calendar": [],
   "indices": [
     {
@@ -204,9 +204,9 @@
     {
       "symbol": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 106.06,
-      "change": -0.31,
-      "change_pct": -0.29,
+      "price": 106.12,
+      "change": -0.25,
+      "change_pct": -0.23,
       "currency": "USD",
       "as_of": "2026-12-24T23:04:34Z",
       "spark": [
@@ -236,9 +236,9 @@
     {
       "symbol": "CL=F",
       "name": "Crude oil",
-      "price": 80.93,
-      "change": -0.36,
-      "change_pct": -0.44,
+      "price": 80.63,
+      "change": -0.66,
+      "change_pct": -0.81,
       "currency": "USD",
       "as_of": "2026-12-24T18:44:59Z",
       "spark": [
@@ -529,13 +529,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49430,
-      "change_24h": -0.02,
-      "change_7d": 5.92,
-      "market_cap": 994749360530,
-      "volume_24h": 17790513185,
+      "price": 49284,
+      "change_24h": -1.16,
+      "change_7d": 4.32,
+      "market_cap": 991811185132,
+      "volume_24h": 16764860461,
       "spark": [
-        46839.8252,
         47129.1407,
         46628.7061,
         46500.2921,
@@ -576,20 +575,20 @@
         49506.5501,
         48941.5676,
         49350.6426,
-        49300.7672
+        49300.7672,
+        49583.8057
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1579.15,
-      "change_24h": 0.18,
-      "change_7d": 2.49,
-      "market_cap": 193189546651,
-      "volume_24h": 6017843872,
+      "price": 1577.5,
+      "change_24h": -0.61,
+      "change_7d": 0.92,
+      "market_cap": 192989510514,
+      "volume_24h": 5224974821,
       "spark": [
-        1543.854,
         1561.1719,
         1549.0068,
         1546.2608,
@@ -630,20 +629,20 @@
         1571.5042,
         1558.425,
         1573.9128,
-        1575.4105
+        1575.4105,
+        1581.5698
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 60.23,
-      "change_24h": -1.28,
-      "change_7d": 1.34,
-      "market_cap": 35934744420,
-      "volume_24h": 1392691673,
+      "price": 59.98,
+      "change_24h": -2.22,
+      "change_7d": -0.76,
+      "market_cap": 35784597940,
+      "volume_24h": 1183524888,
       "spark": [
-        59.7007,
         60.1676,
         59.5006,
         59.4691,
@@ -684,20 +683,20 @@
         60.5486,
         59.8139,
         60.1588,
-        60.0818
+        60.0818,
+        60.3402
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.805658,
-      "change_24h": -1.17,
-      "change_7d": 2.56,
-      "market_cap": 51357946877,
-      "volume_24h": 711263748,
+      "price": 0.80362,
+      "change_24h": -1.74,
+      "change_7d": 1.14,
+      "market_cap": 51226964212,
+      "volume_24h": 611688130,
       "spark": [
-        0.7893,
         0.7937,
         0.782,
         0.7818,
@@ -738,20 +737,20 @@
         0.8102,
         0.8021,
         0.8058,
-        0.8046
+        0.8046,
+        0.8079
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 466.31,
-      "change_24h": 0.29,
-      "change_7d": 3.66,
-      "market_cap": 61322846613,
-      "volume_24h": 327302093,
+      "price": 466.47,
+      "change_24h": -0.17,
+      "change_7d": 2.52,
+      "market_cap": 61341070442,
+      "volume_24h": 308714195,
       "spark": [
-        451.4109,
         454.0561,
         449.5633,
         450.7904,
@@ -792,20 +791,20 @@
         463.502,
         462.3723,
         465.7035,
-        465.8443
+        465.8443,
+        467.3296
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04915233,
-      "change_24h": -1.61,
-      "change_7d": -0.37,
-      "market_cap": 7726970713,
-      "volume_24h": 249510581,
+      "price": 0.04887455,
+      "change_24h": -2.71,
+      "change_7d": -2.49,
+      "market_cap": 7683123060,
+      "volume_24h": 227953262,
       "spark": [
-        0.0496,
         0.0501,
         0.0493,
         0.0496,
@@ -846,14 +845,15 @@
         0.0497,
         0.0492,
         0.0494,
+        0.0493,
         0.0493
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1795138838114.406,
-    "market_cap_change_24h": -4.43,
-    "btc_dominance": 55.4
+    "total_market_cap": 1791604011898.5361,
+    "market_cap_change_24h": -5.31,
+    "btc_dominance": 55.3
   },
   "fear_greed": {
     "value": 15,
@@ -861,6 +861,24 @@
     "week_ago": 12
   },
   "news": [
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "source": "CNBC",
+      "published": "2026-12-26T21:04:40Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-26T19:58:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -950,24 +968,6 @@
       "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "published": "2026-12-26T17:56:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "source": "CNBC",
-      "published": "2026-12-26T17:15:53Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "3 reasons this is a great time to buy stocks \u2014 and 3 stocks that insiders love",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-26T17:10:00Z",
       "topic": "markets",
       "tags": [],
       "watch": false
