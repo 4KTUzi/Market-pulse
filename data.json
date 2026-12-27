@@ -1,9 +1,18 @@
 {
-  "generated_at": "2026-12-27T02:51:15Z",
-  "next_update_at": "2026-12-27T03:21:15Z",
+  "generated_at": "2026-12-27T10:05:36Z",
+  "next_update_at": "2026-12-27T10:35:36Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin -0.9% over 24h, Ethereum -0.3%. Crypto Fear & Greed: 16 (Extreme Fear). 1 of 31 recent headlines are flagged as possible market movers.",
-  "calendar": [],
+  "snapshot": "US stocks: S&P 500 +0.71%, Nasdaq +0.63%, Dow Jones +0.86% at the last close or live price. VIX is 14.8 (calm). Biggest watchlist move: Microsoft +1.40%. Bitcoin +1.8% over 24h, Ethereum +2.2%. Crypto Fear & Greed: 16 (Extreme Fear). 1 of 31 recent headlines are flagged as possible market movers.",
+  "calendar": [
+    {
+      "title": "FOMC Meeting Minutes",
+      "country": "USD",
+      "time": "2026-12-30T19:00:00Z",
+      "impact": "High",
+      "forecast": null,
+      "previous": null
+    }
+  ],
   "indices": [
     {
       "symbol": "^GSPC",
@@ -210,7 +219,6 @@
       "currency": "USD",
       "as_of": "2026-12-24T23:04:34Z",
       "spark": [
-        103.67,
         104.01,
         104.39,
         104.72,
@@ -242,7 +250,6 @@
       "currency": "USD",
       "as_of": "2026-12-24T18:44:59Z",
       "spark": [
-        83.68,
         83.08,
         82.4,
         86.41,
@@ -262,19 +269,18 @@
         81.94,
         84.34,
         81.29,
-        80.93
+        80.63
       ]
     },
     {
       "symbol": "GC=F",
       "name": "Gold",
-      "price": 3646.7,
-      "change": 28.1,
-      "change_pct": 0.78,
+      "price": 3651.5,
+      "change": 32.9,
+      "change_pct": 0.91,
       "currency": "USD",
       "as_of": "2026-12-24T18:44:57Z",
       "spark": [
-        3535.8,
         3639.6,
         3665.8,
         3627.7,
@@ -294,7 +300,7 @@
         3635.9,
         3607.3,
         3618.6,
-        3646.7
+        3651.5
       ]
     }
   ],
@@ -529,14 +535,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 49201,
-      "change_24h": -0.95,
-      "change_7d": 4.91,
-      "market_cap": 990134164021,
-      "volume_24h": 15038794980,
+      "price": 49679,
+      "change_24h": 1.84,
+      "change_7d": 6.67,
+      "market_cap": 999769607156,
+      "volume_24h": 12727740758,
       "spark": [
-        46972.042,
-        46444.038,
         46453.2714,
         47074.6182,
         46692.1449,
@@ -576,21 +580,21 @@
         48810.8464,
         49405.8971,
         49349.3069,
-        49198.2475
+        49198.2475,
+        49244.9566,
+        49217.4102
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1576.39,
-      "change_24h": -0.29,
-      "change_7d": 1.09,
-      "market_cap": 192856451976,
-      "volume_24h": 4777540467,
+      "price": 1592.76,
+      "change_24h": 2.2,
+      "change_7d": 2.7,
+      "market_cap": 194859343862,
+      "volume_24h": 3963644088,
       "spark": [
-        1562.1974,
-        1545.0549,
         1548.9064,
         1564.0699,
         1547.1777,
@@ -630,21 +634,21 @@
         1558.7014,
         1577.0526,
         1577.1714,
-        1572.8043
+        1572.8043,
+        1579.2961,
+        1577.4411
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.58,
-      "change_24h": -2.17,
-      "change_7d": -0.56,
-      "market_cap": 35544956934,
-      "volume_24h": 1146152054,
+      "price": 60.3,
+      "change_24h": 1.05,
+      "change_7d": 1.0,
+      "market_cap": 35979284129,
+      "volume_24h": 847888109,
       "spark": [
-        60.0149,
-        59.296,
         59.6166,
         61.2817,
         60.1096,
@@ -684,21 +688,21 @@
         59.7124,
         60.1916,
         60.0416,
-        59.9183
+        59.9183,
+        59.7905,
+        59.9218
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.79926,
-      "change_24h": -1.79,
-      "change_7d": 1.48,
-      "market_cap": 50950116411,
-      "volume_24h": 611455420,
+      "price": 0.805511,
+      "change_24h": 0.72,
+      "change_7d": 2.89,
+      "market_cap": 51348588284,
+      "volume_24h": 487372149,
       "spark": [
-        0.7879,
-        0.781,
         0.7832,
         0.7948,
         0.7858,
@@ -738,21 +742,21 @@
         0.7999,
         0.8073,
         0.8028,
-        0.8031
+        0.8031,
+        0.8022,
+        0.8028
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 465.73,
-      "change_24h": 0.16,
-      "change_7d": 2.91,
-      "market_cap": 61246532748,
-      "volume_24h": 296964193,
+      "price": 468.96,
+      "change_24h": 1.49,
+      "change_7d": 3.94,
+      "market_cap": 61671925442,
+      "volume_24h": 221683272,
       "spark": [
-        452.8628,
-        449.7052,
         451.693,
         455.7051,
         451.6525,
@@ -792,21 +796,21 @@
         462.8236,
         466.1585,
         465.9985,
-        465.3184
+        465.3184,
+        466.411,
+        467.4895
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04833938,
-      "change_24h": -3.25,
-      "change_7d": -2.71,
-      "market_cap": 7599172050,
-      "volume_24h": 213270066,
+      "price": 0.04879388,
+      "change_24h": -0.3,
+      "change_7d": -2.64,
+      "market_cap": 7670620462,
+      "volume_24h": 178611514,
       "spark": [
-        0.0498,
-        0.0495,
         0.0501,
         0.0507,
         0.0496,
@@ -846,14 +850,16 @@
         0.049,
         0.0493,
         0.0491,
-        0.0489
+        0.0489,
+        0.0486,
+        0.0485
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1787428064416.7192,
-    "market_cap_change_24h": -5.6,
-    "btc_dominance": 55.3
+    "total_market_cap": 1801433696162.7297,
+    "market_cap_change_24h": -1.95,
+    "btc_dominance": 55.4
   },
   "fear_greed": {
     "value": 16,
@@ -861,6 +867,26 @@
     "week_ago": 13
   },
   "news": [
+    {
+      "title": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2026-12-27T06:27:00Z",
+      "topic": "markets",
+      "tags": [],
+      "watch": false
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "source": "CNBC",
+      "published": "2026-12-27T06:00:01Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
     {
       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
       "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -961,15 +987,6 @@
         "Regulation & legal",
         "Crypto"
       ],
-      "watch": false
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2026-12-26T17:56:00Z",
-      "topic": "markets",
-      "tags": [],
       "watch": false
     },
     {
@@ -1152,15 +1169,6 @@
       "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "source": "CNBC",
       "published": "2026-12-24T16:34:28Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "source": "CNBC",
-      "published": "2026-12-24T16:11:59Z",
       "topic": "markets",
       "tags": [],
       "watch": false
