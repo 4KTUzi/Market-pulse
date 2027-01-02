@@ -1,9 +1,18 @@
 {
-  "generated_at": "2027-01-02T02:53:59Z",
-  "next_update_at": "2027-01-02T03:23:59Z",
+  "generated_at": "2027-01-02T10:11:59Z",
+  "next_update_at": "2027-01-02T10:41:59Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 -0.90%, Nasdaq -0.96%, Dow Jones -0.88% at the last close or live price. VIX is 17.7 (calm). Biggest watchlist move: Nvidia -1.33%. Bitcoin -4.1% over 24h, Ethereum -3.0%. Crypto Fear & Greed: 12 (Extreme Fear). 3 of 34 recent headlines are flagged as possible market movers.",
-  "calendar": [],
+  "snapshot": "US stocks: S&P 500 -0.90%, Nasdaq -0.96%, Dow Jones -0.88% at the last close or live price. VIX is 17.7 (calm). Biggest watchlist move: Nvidia -1.33%. Bitcoin -5.2% over 24h, Ethereum -5.7%. Crypto Fear & Greed: 12 (Extreme Fear). 3 of 34 recent headlines are flagged as possible market movers.",
+  "calendar": [
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "time": "2027-01-02T14:00:00Z",
+      "impact": "Medium",
+      "forecast": null,
+      "previous": null
+    }
+  ],
   "indices": [
     {
       "symbol": "^GSPC",
@@ -544,14 +553,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47232,
-      "change_24h": -4.11,
-      "change_7d": -5.48,
-      "market_cap": 950517670782,
-      "volume_24h": 19787167014,
+      "price": 46939,
+      "change_24h": -5.19,
+      "change_7d": -4.48,
+      "market_cap": 944615449745,
+      "volume_24h": 22029301544,
       "spark": [
-        49987.4841,
-        48979.8999,
         48810.8464,
         49405.8971,
         49349.3069,
@@ -591,21 +598,21 @@
         49454.6317,
         49493.9082,
         49159.599,
-        47794.1941
+        47794.1941,
+        47161.6891,
+        46839.6812
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1543.86,
-      "change_24h": -3.0,
-      "change_7d": -2.55,
-      "market_cap": 188904673462,
-      "volume_24h": 6956055174,
+      "price": 1521.52,
+      "change_24h": -5.74,
+      "change_7d": -2.97,
+      "market_cap": 186171353665,
+      "volume_24h": 7538940144,
       "spark": [
-        1589.7913,
-        1560.1511,
         1558.7014,
         1577.0526,
         1577.1714,
@@ -645,21 +652,21 @@
         1610.3924,
         1620.4375,
         1618.8129,
-        1570.0856
+        1570.0856,
+        1547.6936,
+        1525.857
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 57.94,
-      "change_24h": -3.41,
-      "change_7d": -5.06,
-      "market_cap": 34591961784,
-      "volume_24h": 1829955927,
+      "price": 57.44,
+      "change_24h": -5.36,
+      "change_7d": -4.31,
+      "market_cap": 34292304915,
+      "volume_24h": 2057904842,
       "spark": [
-        61.3098,
-        59.8886,
         59.7124,
         60.1916,
         60.0416,
@@ -699,21 +706,21 @@
         60.6152,
         60.9523,
         60.9316,
-        59.3823
+        59.3823,
+        58.1416,
+        57.3941
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.7218,
-      "change_24h": -2.53,
-      "change_7d": -11.77,
-      "market_cap": 46012333919,
-      "volume_24h": 865159167,
+      "price": 0.717678,
+      "change_24h": -4.01,
+      "change_7d": -10.91,
+      "market_cap": 45749535364,
+      "volume_24h": 985251350,
       "spark": [
-        0.8177,
-        0.8029,
         0.7999,
         0.8073,
         0.8028,
@@ -753,21 +760,21 @@
         0.7472,
         0.7505,
         0.7519,
-        0.7382
+        0.7382,
+        0.7215,
+        0.7186
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 448.65,
-      "change_24h": -3.24,
-      "change_7d": -4.14,
-      "market_cap": 59000685803,
-      "volume_24h": 476300650,
+      "price": 447.2,
+      "change_24h": -3.49,
+      "change_7d": -3.72,
+      "market_cap": 58809720615,
+      "volume_24h": 481443628,
       "spark": [
-        466.679,
-        462.3013,
         462.8236,
         466.1585,
         465.9985,
@@ -807,21 +814,21 @@
         463.2857,
         464.7152,
         464.9166,
-        453.9359
+        453.9359,
+        448.0969,
+        445.7942
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04382721,
-      "change_24h": -5.03,
-      "change_7d": -12.84,
-      "market_cap": 6889838369,
-      "volume_24h": 357669020,
+      "price": 0.04381365,
+      "change_24h": -5.81,
+      "change_7d": -11.23,
+      "market_cap": 6887705507,
+      "volume_24h": 391002288,
       "spark": [
-        0.0502,
-        0.0493,
         0.049,
         0.0493,
         0.0491,
@@ -861,14 +868,16 @@
         0.0465,
         0.0467,
         0.0463,
-        0.0444
+        0.0444,
+        0.0438,
+        0.0437
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1766470312886.7595,
-    "market_cap_change_24h": -5.32,
-    "btc_dominance": 53.8
+    "total_market_cap": 1720324519792.5518,
+    "market_cap_change_24h": -6.94,
+    "btc_dominance": 54.8
   },
   "fear_greed": {
     "value": 12,
@@ -876,6 +885,51 @@
     "week_ago": 15
   },
   "news": [
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC",
+      "published": "2027-01-02T10:10:17Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "source": "CNBC",
+      "published": "2027-01-02T08:56:20Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade"
+      ],
+      "watch": false
+    },
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T08:51:00Z",
+      "topic": "crypto",
+      "tags": [
+        "Crypto"
+      ],
+      "watch": false
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published": "2027-01-02T07:31:00Z",
+      "topic": "crypto",
+      "tags": [
+        "Geopolitics & trade",
+        "Crypto"
+      ],
+      "watch": false
+    },
     {
       "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
       "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
@@ -888,17 +942,6 @@
         "Crypto"
       ],
       "watch": true
-    },
-    {
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "source": "CNBC",
-      "published": "2027-01-02T01:47:44Z",
-      "topic": "markets",
-      "tags": [
-        "Geopolitics & trade"
-      ],
-      "watch": false
     },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -1142,41 +1185,10 @@
       "watch": false
     },
     {
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-      "source": "CNBC",
-      "published": "2026-12-31T17:37:44Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published": "2026-12-31T17:32:01Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-31T16:59:29Z",
-      "topic": "crypto",
-      "tags": [
-        "Crypto"
-      ],
-      "watch": false
-    },
-    {
-      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
-      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-31T12:40:29Z",
       "topic": "crypto",
       "tags": [
         "Crypto"
