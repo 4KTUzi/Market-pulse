@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T22:12:33Z",
-  "next_update_at": "2027-01-01T22:42:33Z",
+  "generated_at": "2027-01-02T02:53:59Z",
+  "next_update_at": "2027-01-02T03:23:59Z",
   "refresh_minutes": 30,
-  "snapshot": "US stocks: S&P 500 -0.90%, Nasdaq -0.96%, Dow Jones -0.88% at the last close or live price. VIX is 17.7 (calm). Biggest watchlist move: Nvidia -1.33%. Bitcoin -3.5% over 24h, Ethereum -1.9%. Crypto Fear & Greed: 19 (Extreme Fear). 2 of 34 recent headlines are flagged as possible market movers.",
+  "snapshot": "US stocks: S&P 500 -0.90%, Nasdaq -0.96%, Dow Jones -0.88% at the last close or live price. VIX is 17.7 (calm). Biggest watchlist move: Nvidia -1.33%. Bitcoin -4.1% over 24h, Ethereum -3.0%. Crypto Fear & Greed: 12 (Extreme Fear). 3 of 34 recent headlines are flagged as possible market movers.",
   "calendar": [],
   "indices": [
     {
@@ -544,13 +544,12 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47796,
-      "change_24h": -3.45,
-      "change_7d": -3.2,
-      "market_cap": 961844879114,
-      "volume_24h": 17605167807,
+      "price": 47232,
+      "change_24h": -4.11,
+      "change_7d": -5.48,
+      "market_cap": 950517670782,
+      "volume_24h": 19787167014,
       "spark": [
-        49778.4098,
         49987.4841,
         48979.8999,
         48810.8464,
@@ -591,20 +590,20 @@
         49116.3844,
         49454.6317,
         49493.9082,
-        49159.599
+        49159.599,
+        47794.1941
       ]
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1569.99,
-      "change_24h": -1.95,
-      "change_7d": -0.24,
-      "market_cap": 192083549727,
-      "volume_24h": 6003231585,
+      "price": 1543.86,
+      "change_24h": -3.0,
+      "change_7d": -2.55,
+      "market_cap": 188904673462,
+      "volume_24h": 6956055174,
       "spark": [
-        1586.0195,
         1589.7913,
         1560.1511,
         1558.7014,
@@ -645,20 +644,20 @@
         1591.5106,
         1610.3924,
         1620.4375,
-        1618.8129
+        1618.8129,
+        1570.0856
       ]
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.36,
-      "change_24h": -1.1,
-      "change_7d": -2.52,
-      "market_cap": 35440598623,
-      "volume_24h": 1539221252,
+      "price": 57.94,
+      "change_24h": -3.41,
+      "change_7d": -5.06,
+      "market_cap": 34591961784,
+      "volume_24h": 1829955927,
       "spark": [
-        61.2093,
         61.3098,
         59.8886,
         59.7124,
@@ -699,20 +698,20 @@
         59.8305,
         60.6152,
         60.9523,
-        60.9316
+        60.9316,
+        59.3823
       ]
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price": 0.737665,
-      "change_24h": -0.54,
-      "change_7d": -9.24,
-      "market_cap": 47034009293,
-      "volume_24h": 705851137,
+      "price": 0.7218,
+      "change_24h": -2.53,
+      "change_7d": -11.77,
+      "market_cap": 46012333919,
+      "volume_24h": 865159167,
       "spark": [
-        0.8172,
         0.8177,
         0.8029,
         0.7999,
@@ -753,20 +752,20 @@
         0.7397,
         0.7472,
         0.7505,
-        0.7519
+        0.7519,
+        0.7382
       ]
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price": 453.12,
-      "change_24h": -2.15,
-      "change_7d": -2.35,
-      "market_cap": 59588602793,
-      "volume_24h": 428066037,
+      "price": 448.65,
+      "change_24h": -3.24,
+      "change_7d": -4.14,
+      "market_cap": 59000685803,
+      "volume_24h": 476300650,
       "spark": [
-        466.9052,
         466.679,
         462.3013,
         462.8236,
@@ -807,20 +806,20 @@
         461.6017,
         463.2857,
         464.7152,
-        464.9166
+        464.9166,
+        453.9359
       ]
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "price": 0.04440411,
-      "change_24h": -3.92,
-      "change_7d": -10.71,
-      "market_cap": 6979211818,
-      "volume_24h": 276939181,
+      "price": 0.04382721,
+      "change_24h": -5.03,
+      "change_7d": -12.84,
+      "market_cap": 6889838369,
+      "volume_24h": 357669020,
       "spark": [
-        0.0501,
         0.0502,
         0.0493,
         0.049,
@@ -861,26 +860,40 @@
         0.046,
         0.0465,
         0.0467,
-        0.0463
+        0.0463,
+        0.0444
       ]
     }
   ],
   "crypto_global": {
-    "total_market_cap": 1781794025771.585,
-    "market_cap_change_24h": -4.8,
+    "total_market_cap": 1766470312886.7595,
+    "market_cap_change_24h": -5.32,
     "btc_dominance": 53.8
   },
   "fear_greed": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
     "week_ago": 15
   },
   "news": [
     {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "2027-01-02T02:26:00Z",
+      "topic": "markets",
+      "tags": [
+        "Geopolitics & trade",
+        "Energy",
+        "Crypto"
+      ],
+      "watch": true
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "source": "CNBC",
-      "published": "2027-01-01T21:01:48Z",
+      "published": "2027-01-02T01:47:44Z",
       "topic": "markets",
       "tags": [
         "Geopolitics & trade"
@@ -1002,15 +1015,6 @@
       "watch": false
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "2027-01-01T15:45:00Z",
-      "topic": "markets",
-      "tags": [],
-      "watch": false
-    },
-    {
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -1053,17 +1057,6 @@
         "Crypto"
       ],
       "watch": true
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC",
-      "published": "2027-01-01T08:05:30Z",
-      "topic": "markets",
-      "tags": [
-        "Geopolitics & trade"
-      ],
-      "watch": false
     },
     {
       "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
@@ -1146,6 +1139,15 @@
       "tags": [
         "Energy"
       ],
+      "watch": false
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "source": "CNBC",
+      "published": "2026-12-31T17:37:44Z",
+      "topic": "markets",
+      "tags": [],
       "watch": false
     },
     {
